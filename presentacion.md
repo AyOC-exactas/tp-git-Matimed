@@ -1,6 +1,6 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
+Hola! Mi nombre es Mati!.
 
-En mi tiempo libre me gusta...
+En mi tiempo libre me gusta leer ficción, tocar el piano y hacer deportes
 
-Mi instrucción favorita del manual de intel es...
+Mi instrucción favorita del manual de intel es FWAIT
